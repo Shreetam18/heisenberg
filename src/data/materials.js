@@ -31,43 +31,91 @@ export const materials = {
     },
     {
       name: 'Experiment No 2 - Universal NAND NOR',
-      path: `${base}experiments/Experiment No 2 Universal NAND NOR.pdf`,
+      path: `${base}experiments/Experiment No 2 - Universal NAND NOR.pdf`,
     },
     {
       name: 'Experiment No 3 - Half Adder Using Basic Gates',
-      path: `${base}experiments/Experiment no 3 half adder using basic gates.pdf`,
+      path: `${base}experiments/Experiment No 3 - Half Adder Using Basic Gates.pdf`,
     },
     {
       name: 'Experiment No 4 - Half Adder Using Universal Logic Gates Only',
-      path: `${base}experiments/Experiment no 4 half adder using Universal logic gates only.pdf`,
+      path: `${base}experiments/Experiment No 4 - Half Adder Using Universal Logic Gates Only.pdf`,
     },
     {
       name: 'Experiment No 5 - Half Subtractor Using Universal Logic Gates Only',
-      path: `${base}experiments/Experiment no 5 half subtractor using Universal logic gates only.pdf`,
+      path: `${base}experiments/Experiment No 5 - Half Subtractor Using Universal Logic Gates Only.pdf`,
     },
     {
       name: 'Experiment No 6 - Full Adder Using Logic Gates',
-      path: `${base}experiments/Experiment no 6 full adder using logic gates.pdf`,
+      path: `${base}experiments/Experiment No 6 - Full Adder Using Logic Gates.pdf`,
     },
     {
       name: 'Experiment No 7 - Construction of 4 to 1 Multiplexer Using Basic Logic Gates',
-      path: `${base}experiments/Experiment no 7 Construction of 4 to 1 multiplexer using basic logic gates.pdf`,
+      path: `${base}experiments/Experiment No 7 - Construction of 4 to 1 Multiplexer Using Basic Logic Gates.pdf`,
     },
     {
       name: 'Experiment No 8 - Realization of Half Adder Using 4 to 1 Multiplexer 74153',
-      path: `${base}experiments/Experiment no 8 realization of half adder using 4 to 1 multiplexer 74153.pdf`,
+      path: `${base}experiments/Experiment No 8 - Realization of Half Adder Using 4 to 1 Multiplexer 74153.pdf`,
     },
     {
       name: 'Experiment No 9 - Realization of Full Adder Using 4 to 1 Multiplexer 74153',
-      path: `${base}experiments/Experiment no 9 realization of full adder using 4 to 1 multiplexer 74153.pdf`,
+      path: `${base}experiments/Experiment No 9 - Realization of Full Adder Using 4 to 1 Multiplexer 74153.pdf`,
     },
     {
       name: 'Experiment No 10 - Realization of OR, NOT and AND Functions Using 4 to 1 Multiplexer',
-      path: `${base}experiments/ex10 Realization of OR, NOT and AND functions uisng 4 to 1 Multiplexer..pdf`,
+      path: `${base}experiments/Experiment No 10 - Realization of OR, NOT and AND Functions Using 4 to 1 Multiplexer.pdf`,
     },
     {
       name: 'Experiment No 11 - Decoder Construction Using Basic Logic Gates',
-      path: `${base}experiments/ex 11 Decoder construction using basic logic gates.pdf`,
+      path: `${base}experiments/Experiment No 11 - Decoder Construction Using Basic Logic Gates.pdf`,
+    },
+    {
+      name: 'Experiment No 12 - Seven Segment Display and Decoder',
+      path: `${base}experiments/Experiment No 12 - Seven Segment Display and Decoder.pdf`,
+    },
+    {
+      name: 'Experiment No 13 - 3 to 8 Decoder Construction Using NAND Gates',
+      path: `${base}experiments/Experiment No 13 - 3 to 8 Decoder Construction Using NAND Gates.pdf`,
+    },
+    {
+      name: 'Experiment No 14 - Half Adder Using Decoders',
+      path: `${base}experiments/Experiment No 14 - Half Adder Using Decoders.pdf`,
+    },
+    {
+      name: 'Experiment No 15 - Priority Encoder',
+      path: `${base}experiments/Experiment No 15 - Priority Encoder.pdf`,
+    },
+    {
+      name: 'Experiment No 16 - SR Latch Using NAND Gates',
+      path: `${base}experiments/Experiment No 16 - SR Latch Using NAND Gates.pdf`,
+    },
+    {
+      name: 'Experiment No 17 - SR Latch Using NAND Gates',
+      path: `${base}experiments/Experiment No 17 - SR Latch Using NAND Gates.pdf`,
+    },
+    {
+      name: 'Experiment No 18 - Gated SR Latch Using NAND Gates',
+      path: `${base}experiments/Experiment No 18 - Gated SR Latch Using NAND Gates.pdf`,
+    },
+    {
+      name: 'Experiment No 19 - Gated D Latch Using NAND Gates',
+      path: `${base}experiments/Experiment No 19 - Gated D Latch Using NAND Gates.pdf`,
+    },
+    {
+      name: 'Experiment No 20 - Gated JK Latch Using NAND Gates',
+      path: `${base}experiments/Experiment No 20 - Gated JK Latch Using NAND Gates.pdf`,
+    },
+    {
+      name: 'Experiment No 21 - Master Slave Flipflop',
+      path: `${base}experiments/Experiment No 21 - Master Slave Flipflop.pdf`,
+    },
+    {
+      name: 'Experiment No 22 - JK Using NAND Gate',
+      path: `${base}experiments/Experiment No 22 - JK Using NAND Gate.pdf`,
+    },
+    {
+      name: 'Experiment No 23 - Construction of Asynchronous UP Counter (4 Bit) Using J-K Flip-Flops',
+      path: `${base}experiments/Experiment No 23 - Construction of Asynchronous UP Counter (4 Bit) Using J-K Flip-Flops.pdf`,
     },
   ],
 
